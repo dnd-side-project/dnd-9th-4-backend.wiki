@@ -4,7 +4,6 @@
 - [요구명세](requirements)
 - [ERD 설계](ERD)
 - [API Docs](api-document)
-- [코드시스템 및 Metadata](Metadata)
 
 **💻 개발**
 - [AWS 환경세팅](ec2-setting)
