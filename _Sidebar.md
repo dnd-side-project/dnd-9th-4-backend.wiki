@@ -1,4 +1,4 @@
-### [Gratz](home)
+### [NewPle](home)
 
 **📋 기획/설계**
 - [요구명세](requirements)
