@@ -2,7 +2,7 @@
 
 **📋 기획/설계**
 - [요구명세](requirements)
-- [ERD 설계](ERD & Class Diagram)
+- [ERD 설계](ERD-Class-Diagram)
 - [API Docs](api-document)
 
 **💻 개발**
