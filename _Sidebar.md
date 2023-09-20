@@ -2,12 +2,12 @@
 
 **📋 기획/설계**
 - [요구명세](requirements)
-- [ERD 설계](ERD)
+- [ERD 설계](ERD & Class Diagram)
 - [API Docs](api-document)
 
 **💻 개발**
 - [AWS 환경세팅](ec2-setting)
-- [Domain 연결](Gratz-Domain)
+- [Domain 연결](NewPle-Domain)
 - [Server 세팅](server-setting)
 
 **개발자 Github**
